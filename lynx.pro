@@ -1,6 +1,10 @@
 TEMPLATE = subdirs
 
 SUBDIRS += \
-    appgui
+    cv \
+    appgui  \
+
+
+appgui.depends = cv
 
 

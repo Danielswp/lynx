@@ -3,9 +3,30 @@ greaterThan(QT_MAJOR_VERSION, 4): QT += widgets
 
 CONFIG += c++20
 
-# INCLUDEPATH += $$PWD/../../3rdparty/md4c/src
-# LIBS += -L"$$PWD/../../3rdparty/md4c/build/src/Debug" -lmd4c-html -lmd4c
+TEMPLATE = app
+TARGET = lynxViewer
+CONFIG(debug, debug|release) {
+    DESTDIR = $$PWD/../bin/debug
+    LIBS += -L"$$PWD/../bin/debug" -lcv_lib
+} else {
+    DESTDIR = $$PWD/../bin/release
+    LIBS += -L"$$PWD/../bin/release" -lcv_lib
+}
+
 LIBS += -luser32
+
+INCLUDEPATH += $$PWD/../cv $$PWD/../include
+
+OPENCV_HOME = C:/opencv/build
+INCLUDEPATH += $$OPENCV_HOME/include $$OPENCV_HOME/include/opencv2
+CONFIG(debug, debug|release) {
+    LIBS += -L$$OPENCV_HOME/x64/vc15/lib \
+                -lopencv_world344d \
+} else {
+    LIBS += -L$$OPENCV_HOME/x64/vc15/lib \
+                -lopencv_world344 \
+}
+
 
 SOURCES += \
     imgviewer.cpp \
@@ -20,9 +41,6 @@ HEADERS += \
 
 FORMS += \
     mainwindow.ui \
-
-# RESOURCES += \
-#     Resources/resources.qrc \
 
 RESOURCES += \
     resource.qrc
