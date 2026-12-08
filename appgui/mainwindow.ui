@@ -41,7 +41,6 @@
     </property>
    </widget>
   </widget>
-  <widget class="QMenuBar" name="menubar"/>
   <widget class="QStatusBar" name="statusbar"/>
  </widget>
  <resources/>

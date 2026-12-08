@@ -8,11 +8,13 @@ CONFIG += c++20
 LIBS += -luser32
 
 SOURCES += \
+    imgviewer.cpp \
     main.cpp \
     mainwindow.cpp \
     SARibbon.cpp \
 
 HEADERS += \
+    imgviewer.h \
     mainwindow.h \
     SARibbon.h \
 
@@ -21,4 +23,7 @@ FORMS += \
 
 # RESOURCES += \
 #     Resources/resources.qrc \
+
+RESOURCES += \
+    resource.qrc
 

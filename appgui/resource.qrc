@@ -1,0 +1,42 @@
+<RCC>
+    <qresource prefix="/">
+        <file>themes/Light/alert.svg</file>
+        <file>themes/Light/checkbox_checked.svg</file>
+        <file>themes/Light/checkbox_checked_disabled.svg</file>
+        <file>themes/Light/checkbox_checked_focus.svg</file>
+        <file>themes/Light/checkbox_unchecked.svg</file>
+        <file>themes/Light/checkbox_unchecked_disabled.svg</file>
+        <file>themes/Light/checkbox_unchecked_focus.svg</file>
+        <file>themes/Light/close.svg</file>
+        <file>themes/Light/cogs.svg</file>
+        <file>themes/Light/collapse.svg</file>
+        <file>themes/Light/dots.svg</file>
+        <file>themes/Light/dots-vert.svg</file>
+        <file>themes/Light/down.svg</file>
+        <file>themes/Light/entry-clear.svg</file>
+        <file>themes/Light/expand.svg</file>
+        <file>themes/Light/filter.svg</file>
+        <file>themes/Light/headphones.svg</file>
+        <file>themes/Light/headphones-off.svg</file>
+        <file>themes/Light/interact.svg</file>
+        <file>themes/Light/layout-horizontal.svg</file>
+        <file>themes/Light/layout-vertical.svg</file>
+        <file>themes/Light/left.svg</file>
+        <file>themes/Light/locked.svg</file>
+        <file>themes/Light/media-pause.svg</file>
+        <file>themes/Light/minus.svg</file>
+        <file>themes/Light/mute.svg</file>
+        <file>themes/Light/no_sources.svg</file>
+        <file>themes/Light/plus.svg</file>
+        <file>themes/Light/popout.svg</file>
+        <file>themes/Light/refresh.svg</file>
+        <file>themes/Light/revert.svg</file>
+        <file>themes/Light/right.svg</file>
+        <file>themes/Light/save.svg</file>
+        <file>themes/Light/trash.svg</file>
+        <file>themes/Light/up.svg</file>
+        <file>themes/Light/updown.svg</file>
+        <file>themes/Light/visible.svg</file>
+        <file>themes/dynamicwavform.gif</file>
+    </qresource>
+</RCC>
